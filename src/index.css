@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --animate-spin-slow: spin 12s linear infinite;
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Base custom styles to guarantee a pristine, executive look */
+body {
+  font-family: var(--font-sans);
+  background-color: #fafbfc;
+  color: #0f172a;
+}
+
+/* Ambient elegant workspace background styling */
+.workspace-bg {
+  background-color: #f8fafc;
+  background-image: 
+    radial-gradient(#e2e8f0 1.2px, transparent 1.2px), 
+    radial-gradient(#e2e8f0 1.2px, #f8fafc 1.2px);
+  background-size: 40px 40px;
+  background-position: 0 0, 20px 20px;
+}
